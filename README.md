@@ -6,7 +6,7 @@
 
 An interactive, zero-bloat coding fundamentals reference built for students, junior developers, vibe coders, and working programmers who want to quickly compare syntax or revisit forgotten basics.
 
-[![CI](https://github.com/AlphaIsYour/youralpha-02-enosyntax/actions/workflows/ci.yml/badge.svg)](https://github.com/AlphaIsYour/youralpha-02-enosyntax/actions)
+[![CI](https://github.com/AlphaIsYour/enosyntax/actions/workflows/ci.yml/badge.svg)](https://github.com/AlphaIsYour/enosyntax/actions)
 [![Next.js](https://img.shields.io/badge/Next.js-16.2-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
@@ -61,8 +61,8 @@ EnoSyntax has **no external database or API key requirements**. You can clone an
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AlphaIsYour/youralpha-02-enosyntax.git
-cd youralpha-02-enosyntax
+git clone https://github.com/AlphaIsYour/enosyntax.git
+cd enosyntax
 
 # 2. Install dependencies
 npm install
@@ -150,9 +150,9 @@ Please also read and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 Thank you to everyone who has contributed to making EnoSyntax better!
 
 <!-- You can see all contributors on GitHub -->
-[![Contributors](https://img.shields.io/github/contributors/AlphaIsYour/youralpha-02-enosyntax)](https://github.com/AlphaIsYour/youralpha-02-enosyntax/graphs/contributors)
+[![Contributors](https://img.shields.io/github/contributors/AlphaIsYour/enosyntax)](https://github.com/AlphaIsYour/enosyntax/graphs/contributors)
 
-*Want to see your name here? Check out our open [`good first issues`](https://github.com/AlphaIsYour/youralpha-02-enosyntax/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and submit your first PR!*
+*Want to see your name here? Check out our open [`good first issues`](https://github.com/AlphaIsYour/enosyntax/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and submit your first PR!*
 
 ---
 

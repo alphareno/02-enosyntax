@@ -24,8 +24,8 @@ EnoSyntax has **zero external database or API dependencies**. You can get it run
 ### Steps
 ```bash
 # 1. Fork the repository on GitHub, then clone your fork
-git clone https://github.com/AlphaIsYour/youralpha-02-enosyntax.git
-cd youralpha-02-enosyntax
+git clone https://github.com/AlphaIsYour/enosyntax.git
+cd enosyntax
 
 # 2. Install dependencies
 npm install
@@ -163,5 +163,5 @@ Found an error, an un-idiomatic snippet, or an outdated syntax?
 ## ❓ Need Help?
 
 If you have questions, run into issues, or want to discuss a new feature before building it:
-- Open an [Issue](https://github.com/AlphaIsYour/youralpha-02-enosyntax/issues) with the **Question / Discussion** label.
+- Open an [Issue](https://github.com/AlphaIsYour/enosyntax/issues) with the **Question / Discussion** label.
 - Leave a comment on the relevant issue or PR — we are happy to guide you through the process!
