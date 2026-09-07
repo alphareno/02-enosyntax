@@ -1,196 +1,173 @@
-# EnoSyntax
+<div align="center">
 
-An interactive coding fundamentals reference that lets you compare syntax across **15+ programming languages**. Built for students, junior developers, vibe coders, and working programmers who want to quickly revisit forgotten basics.
+# EnoSyntax ⚡
 
-**The core idea:** Choose a concept first, then see how it looks in every language.
+**Compare syntax across 15+ programming languages. Master the fundamentals.**
 
-## Features
+An interactive, zero-bloat coding fundamentals reference built for students, junior developers, vibe coders, and working programmers who want to quickly compare syntax or revisit forgotten basics.
 
-- **16 Programming Concepts** — Variables, data types, arrays, maps, if/else, switch, loops, foreach, functions, returns, classes, interfaces, exceptions, file I/O, string formatting, collection operations
-- **13 Must-Know Algorithms** — Linear search, binary search, bubble sort, palindrome check, factorial, fibonacci, max-min scan, duplicate detection, frequency counting, prefix sum, two-sum, reverse string, matrix traversal
-- **15+ Languages** — JavaScript, TypeScript, Python, Java, Go, Rust, Ruby, PHP, C, C++, C#, Kotlin, Swift, Solidity, Bash
-- **Instant Language Tabs** — Switch between languages with one click
-- **Copy Buttons** — One-click copy for every code example
-- **Mental Models** — Understand the "why" behind each concept
-- **Common Mistakes** — Avoid the pitfalls others fall into
-- **Search & Filter** — Find any concept or algorithm instantly
-- **Responsive Design** — Works beautifully on desktop, tablet, and mobile
-- **Dark Mode** — Automatic dark/light theme
-- **Static Site** — All pages pre-rendered for instant loading
+[![CI](https://github.com/AlphaIsYour/youralpha-02-enosyntax/actions/workflows/ci.yml/badge.svg)](https://github.com/AlphaIsYour/youralpha-02-enosyntax/actions)
+[![Next.js](https://img.shields.io/badge/Next.js-16.2-black?logo=next.js)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-## Tech Stack
+[Live Demo](http://localhost:3000) · [Browse Concepts](#-features) · [Explore Algorithms](#-must-know-algorithms) · [Contribute](CONTRIBUTING.md)
 
-- **Framework:** Next.js 16 (App Router)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS 4
-- **Icons:** Lucide React
-- **Utilities:** clsx
-- **Deployment:** Vercel-ready
+</div>
 
-## Getting Started
+---
 
-### Prerequisites
+## 💡 Why EnoSyntax?
 
-- Node.js 18+
-- npm, yarn, or pnpm
+Most tutorials teach you one language from scratch: from how to install it, to how variables work, to OOP.
 
-### Installation
+**EnoSyntax flips this approach:**
+> *"I already know what a Map/Dictionary or a Binary Search is — I just need to know how to write it in Go, Rust, or Python right now."*
+
+Choose a concept first, and instantly see idiomatic code snippets side-by-side across **15+ languages**, complete with intuitive **mental models** and **common mistakes** to watch out for.
+
+---
+
+## ✨ Features
+
+- **16 Core Programming Concepts** — Variables, primitive data types, string formatting, arrays/lists, maps/dictionaries, if/else, switch/match, loops, foreach iteration, functions, returns, classes, interfaces, exception handling, file I/O, and collection operations.
+- **13 Must-Know Algorithms** — Linear search, binary search, bubble sort, palindrome check, factorial, fibonacci, max-min scan, duplicate detection, frequency counting, prefix sum, two-sum, reverse string, and matrix traversal.
+- **15+ Languages Covered** — JavaScript, TypeScript, Python, Java, Go, Rust, Ruby, PHP, C, C++, C#, Kotlin, Swift, Solidity, and Bash.
+- **Instant Language Tabs** — Switch between languages seamlessly with zero page reload.
+- **One-Click Copy** — Grab clean snippets directly to your clipboard.
+- **Mental Models & Gotchas** — Understand the underlying intuition and avoid common traps.
+- **Time & Space Complexity** — Big-O notations documented for every algorithm.
+- **Instant Search & Filter** — Fast, client-side search across all concepts, algorithms, and languages.
+- **Pure Static Performance** — Pre-rendered SSG with Next.js 16 App Router for blazing-fast load times.
+- **Dark Mode** — Clean, modern design supporting both light and dark preferences.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/) 16 (App Router with Turbopack)
+- **Library**: [React](https://react.dev/) 19
+- **Language**: [TypeScript](https://www.typescriptlang.org/) (Strict mode)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/) 4
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+---
+
+## 🚀 Quickstart
+
+EnoSyntax has **no external database or API key requirements**. You can clone and run it locally in under a minute:
 
 ```bash
-# Clone the repository
-git clone https://github.com/your-username/enosyntax.git
-cd enosyntax
+# 1. Clone the repository
+git clone https://github.com/AlphaIsYour/youralpha-02-enosyntax.git
+cd youralpha-02-enosyntax
 
-# Install dependencies
+# 2. Install dependencies
 npm install
 
-# Start development server
+# 3. Start development server
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Build for Production
+---
 
-```bash
-npm run build
-npm start
-```
+## 📜 Available Scripts
 
-## Project Structure
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Start development server with Turbopack on port 3000 |
+| `npm test` | Run automated data integrity tests (slugs, schemas, language IDs) |
+| `npm run typecheck` | Run TypeScript compiler typechecking (`tsc --noEmit`) |
+| `npm run lint` | Run ESLint across the codebase |
+| `npm run build` | Build static production bundle |
+| `npm start` | Serve production build locally |
+
+---
+
+## 📂 Project Structure
 
 ```
 src/
-├── app/
-│   ├── layout.tsx          # Root layout with header/footer
-│   ├── page.tsx            # Homepage
-│   ├── globals.css         # Global styles
-│   ├── concepts/
-│   │   ├── page.tsx        # Concepts listing
-│   │   └── [slug]/
-│   │       └── page.tsx    # Individual concept page
-│   ├── algorithms/
-│   │   ├── page.tsx        # Algorithms listing
-│   │   └── [slug]/
-│   │       └── page.tsx    # Individual algorithm page
-│   └── search/
-│       └── page.tsx        # Search with filters
-├── components/
-│   ├── Header.tsx          # Navigation header
-│   ├── Footer.tsx          # Site footer
-│   ├── CodeBlock.tsx       # Syntax display with copy
-│   ├── LanguageTabs.tsx    # Language switcher
-│   ├── Sidebar.tsx         # Category navigation
-│   ├── ConceptCard.tsx     # Concept preview card
-│   ├── AlgorithmCard.tsx   # Algorithm preview card
-│   └── InfoBox.tsx         # Warning/tip/info boxes
-└── data/
-    ├── types.ts            # TypeScript interfaces
-    ├── languages.ts        # Language definitions
-    ├── categories.ts       # Category structure
-    ├── concepts/           # 16 concept data files
-    │   ├── index.ts
-    │   ├── variables.ts
-    │   ├── arrays-lists.ts
-    │   └── ...
-    └── algorithms/         # 13 algorithm data files
-        ├── index.ts
-        ├── linear-search.ts
-        ├── binary-search.ts
-        └── ...
+├── app/                  # Next.js App Router (pages & layouts)
+│   ├── algorithms/       # Algorithm catalog & [slug] pages
+│   ├── concepts/         # Concept catalog & [slug] pages
+│   ├── search/           # Instant search and filter page
+│   ├── globals.css       # Tailwind 4 CSS setup
+│   └── layout.tsx        # Root layout with Header & Footer
+├── components/           # Reusable UI components
+│   ├── CodeBlock.tsx     # Snippet container with copy functionality
+│   ├── LanguageTabs.tsx  # Dynamic language tab switcher
+│   ├── Header.tsx        # Top navigation
+│   ├── Footer.tsx        # Site footer
+│   └── ...
+└── data/                 # Modular static content layer
+    ├── types.ts          # TypeScript interfaces (Concept, Algorithm, Language)
+    ├── languages.ts      # 15+ language definitions and theme colors
+    ├── categories.ts     # Category mappings
+    ├── concepts/         # 16 concept data definitions
+    └── algorithms/       # 13 algorithm data definitions
+scripts/
+└── validate-data.mjs     # Automated data integrity validator
 ```
 
-## Adding Content
+---
 
-### Adding a New Concept
+## 🗺️ Roadmap
 
-1. Create a new file in `src/data/concepts/` (e.g., `my-concept.ts`)
-2. Export a `Concept` object with the required fields
-3. Add the import to `src/data/concepts/index.ts`
-4. Add the slug to the appropriate category in `src/data/categories.ts`
+- [x] 16 core concepts with 15 languages
+- [x] 13 essential algorithms with time/space complexity
+- [x] Real-time search & filter page
+- [x] Automated data integrity test suite
+- [x] GitHub Actions CI pipeline
+- [ ] **[Help Wanted]** Syntax highlighting integration (Shiki / Prism)
+- [ ] **[Help Wanted]** Support for more languages (Dart, Elixir, Lua, Zig, Haskell)
+- [ ] **[Help Wanted]** Additional algorithms (Merge Sort, Quick Sort, Stack/Queue, BFS/DFS)
+- [ ] Side-by-side split comparison mode
+- [ ] Local bookmarking / favorites (`localStorage`)
+- [ ] Offline PWA support
 
-### Adding a New Language
+---
 
-1. Add the language definition to `src/data/languages.ts`
-2. Add code examples to each concept/algorithm file
+## 🤝 Contributing
 
-### Data Structure
+Contributions are what make the open-source community such an amazing place to learn and build. Any contributions you make are **greatly appreciated**!
 
-```typescript
-interface Concept {
-  slug: string;
-  title: string;
-  category: string;
-  description: string;
-  difficulty: "beginner" | "intermediate";
-  mentalModel: string;
-  commonMistakes: string[];
-  examples: CodeExample[];
-  relatedConcepts?: string[];
-}
+Please check out our [Contributing Guide](CONTRIBUTING.md) for:
+- Step-by-step instructions for adding new languages or concepts.
+- Code style and snippet conventions.
+- Pre-flight checklist before opening a Pull Request.
 
-interface CodeExample {
-  language: string;
-  code: string;
-  notes?: string;
-}
-```
+Please also read and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
-## Deployment
+---
 
-### Vercel (Recommended)
+## 👥 Contributors
 
-1. Push your code to GitHub
-2. Import the repository on [Vercel](https://vercel.com)
-3. Vercel auto-detects Next.js and deploys
-4. No environment variables needed
+Thank you to everyone who has contributed to making EnoSyntax better!
 
-### Other Platforms
+<!-- You can see all contributors on GitHub -->
+[![Contributors](https://img.shields.io/github/contributors/AlphaIsYour/youralpha-02-enosyntax)](https://github.com/AlphaIsYour/youralpha-02-enosyntax/graphs/contributors)
 
-```bash
-npm run build
-npm start
-```
+*Want to see your name here? Check out our open [`good first issues`](https://github.com/AlphaIsYour/youralpha-02-enosyntax/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and submit your first PR!*
 
-## Scripts
+---
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Build for production |
-| `npm start` | Start production server |
-| `npm run lint` | Run ESLint |
+## ☕ Support
 
-## Roadmap
+If EnoSyntax saved you time, helped you ace a coding interview, or proved useful in your day-to-day work, you can optionally support its development and maintenance:
 
-- [ ] Syntax highlighting (Prism.js or Shiki)
-- [ ] Side-by-side language comparison mode
-- [ ] Bookmarking favorite concepts
-- [ ] Progress tracking for learning
-- [ ] More algorithms (sorting family, graph basics, DP intro)
-- [ ] More languages (Scala, Dart, Elixir, Haskell, Lua)
-- [ ] Interactive code playgrounds
-- [ ] Print-friendly layouts
-- [ ] Offline support (PWA)
+<a href="https://buymeacoffee.com/enoalph" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="160" />
+</a>
 
-## Contributing
+*Contributions in the form of code, suggestions, and feedback are equally valued!*
 
-Contributions are welcome! Here's how:
+---
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b add-new-concept`)
-3. Add your changes
-4. Ensure `npm run build` passes
-5. Submit a pull request
+## 📄 License
 
-### Contribution Ideas
-
-- Add code examples for missing languages
-- Fix incorrect code examples
-- Add new concepts or algorithms
-- Improve explanations and mental models
-- Report bugs or suggest features
-
-## License
-
-MIT License.
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information.

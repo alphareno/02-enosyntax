@@ -1,0 +1,51 @@
+name: "💡 New Concept or Algorithm Request"
+description: "Suggest a new programming fundamental or algorithm to compare"
+title: "[Proposal]: Add "
+labels: ["enhancement", "content", "help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a core programming concept or algorithm that every developer should know.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Concept (e.g., Async/Await, Generics, Enums)
+        - Algorithm (e.g., Merge Sort, Quick Sort, Binary Tree BFS)
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: "e.g., Merge Sort or Async / Await"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Importance
+      description: Explain why this concept/algorithm is fundamental and how developers benefit from it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: mental_model
+    attributes:
+      label: Suggested Mental Model / Analogy
+      description: A simple real-world analogy to help beginners intuitively grasp the concept.
+
+  - type: dropdown
+    id: contribution_intent
+    attributes:
+      label: Are you planning to implement this via PR?
+      options:
+        - "Yes, I will submit a PR"
+        - "No, looking for someone else to implement"
+    validations:
+      required: true

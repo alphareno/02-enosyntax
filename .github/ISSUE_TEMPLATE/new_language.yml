@@ -1,0 +1,50 @@
+name: "🌐 New Language Request / Contribution"
+description: "Propose or contribute examples for a new programming language"
+title: "[Language]: Add support for "
+labels: ["enhancement", "content", "help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Want to see a new language in EnoSyntax? Great! Please provide details below.
+
+  - type: input
+    id: language_name
+    attributes:
+      label: Language Name
+      placeholder: "e.g., Dart, Elixir, Lua, Zig"
+    validations:
+      required: true
+
+  - type: input
+    id: file_extension
+    attributes:
+      label: File Extension
+      placeholder: "e.g., .dart, .ex, .lua, .zig"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: contribution_intent
+    attributes:
+      label: Are you willing to contribute the code examples yourself?
+      options:
+        - "Yes, I will submit a Pull Request"
+        - "No, this is a feature request for the community"
+    validations:
+      required: true
+
+  - type: textarea
+    id: justification
+    attributes:
+      label: Why should this language be added?
+      description: Who is using this language, and why is it valuable for learners?
+    validations:
+      required: true
+
+  - type: textarea
+    id: sample_snippet
+    attributes:
+      label: Sample "Hello World" or Variable declaration
+      description: Provide a quick preview of idiomatic code in this language.
+      render: shell

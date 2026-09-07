@@ -1,0 +1,52 @@
+name: "🐛 Bug Report"
+description: "Report an incorrect code example, broken link, or UI bug"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make EnoSyntax better! Please fill in the details below.
+
+  - type: dropdown
+    id: bug_type
+    attributes:
+      label: Bug Category
+      options:
+        - Incorrect Code Example
+        - UI / Layout / Responsive Bug
+        - Broken Link or Navigation
+        - Typos / Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: affected_page
+    attributes:
+      label: Affected Page URL or File Path
+      placeholder: "e.g., /concepts/loops or src/data/concepts/loops.ts"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: What is wrong? If it's a code snippet, what is the incorrect code and why?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should the code or behavior look like instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Browser version, operating system, or language runtime version (if applicable).
