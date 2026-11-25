@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Auto-ignored for GitHub migration
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+.next/dev/cache/turbopack/f37fad94/00000241.sst
+
